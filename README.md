@@ -112,6 +112,7 @@ Happy Coding! 🚀
 | [0022-generate-parentheses](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0087-scramble-string](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0115-distinct-subsequences) |
+| [0343-integer-break](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0343-integer-break) |
 | [0678-valid-parenthesis-string](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -173,6 +174,7 @@ Happy Coding! 🚀
 | [0202-happy-number](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0263-ugly-number) |
+| [0343-integer-break](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0343-integer-break) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/SuvarnaUllamparthi/leetcode-solutions/tree/master/0507-perfect-number) |
