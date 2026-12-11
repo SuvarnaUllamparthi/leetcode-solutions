@@ -5,23 +5,27 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 0 | 0 | 0 | 0 |
+| 2 | 0 | 2 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 0 days | 0 |
+| 2 days | 2 days | 2 |
 
 | Date | Problems |
 | --- | ---: |
-| - | 0 |
+| 2026-12-10 | 1 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| - | 0 | 0% |
+| Array | 1 | 50% |
+| Greedy | 1 | 50% |
+| String | 1 | 50% |
+| Two Pointers | 1 | 50% |
 
 ## Topics
 
@@ -29,4 +33,6 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
+| [String](Topics/string/) | 1 |
+| [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
