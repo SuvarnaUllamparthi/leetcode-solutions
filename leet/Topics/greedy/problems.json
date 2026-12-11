@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-10T15:27:37.320Z",
+  "updatedAt": "2026-12-11T09:35:38.801Z",
   "problems": [
     {
       "frontendId": "134",
@@ -24,6 +24,26 @@
           "path": "leet/0134-gas-station/0134-gas-station.py",
           "sha": "6392c1a301cae3682c3ac13cf6e5840d9f849acc",
           "lastSyncedAt": "2026-12-10T15:27:37.320Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "738",
+      "title": "Monotone Increasing Digits",
+      "slug": "monotone-increasing-digits",
+      "problemName": "0738-monotone-increasing-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/monotone-increasing-digits/",
+      "folderPath": "leet/0738-monotone-increasing-digits/",
+      "readmePath": "leet/0738-monotone-increasing-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0738-monotone-increasing-digits.py",
+          "path": "leet/0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
+          "sha": "482444288308ad4105082fb3f05daafedd74ddf7",
+          "lastSyncedAt": "2026-12-11T09:35:38.801Z"
         }
       ]
     }
