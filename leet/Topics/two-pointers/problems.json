@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T05:26:34.278Z",
+  "updatedAt": "2026-12-23T09:11:21.034Z",
   "problems": [
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "leet/0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "leet/0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.py",
+          "path": "leet/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.py",
+          "sha": "4c44ed178bb0894c3b6d582a09d4b86d1ced783a",
+          "lastSyncedAt": "2026-12-23T09:11:21.034Z"
+        }
+      ]
+    },
     {
       "frontendId": "3983",
       "title": "Subsequence After One Replacement",
