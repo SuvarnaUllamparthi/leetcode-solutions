@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T10:00:54.933Z",
+  "updatedAt": "2026-12-23T10:01:15.451Z",
   "problems": [
     {
       "frontendId": "171",
@@ -24,6 +24,26 @@
           "path": "leet/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
           "sha": "2fc7c07766b42fa8c1932ebe308effbbbe801fe2",
           "lastSyncedAt": "2026-12-23T09:58:44.313Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1021",
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "problemName": "1021-remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-outermost-parentheses/",
+      "folderPath": "leet/1021-remove-outermost-parentheses/",
+      "readmePath": "leet/1021-remove-outermost-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1021-remove-outermost-parentheses.py",
+          "path": "leet/1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.py",
+          "sha": "51f255c278724839fe2a14a3a5ff4e50f76ebbd5",
+          "lastSyncedAt": "2026-12-23T10:01:15.451Z"
         }
       ]
     },
