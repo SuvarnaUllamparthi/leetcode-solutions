@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-23T09:59:54.118Z",
+  "updatedAt": "2026-12-23T10:00:25.783Z",
   "problems": [
     {
       "frontendId": "1342",
@@ -24,6 +24,26 @@
           "path": "leet/1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.py",
           "sha": "8353df3408e3e57ff02328f81b159b68c73671a0",
           "lastSyncedAt": "2026-12-23T09:57:39.643Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2897",
+      "title": "Apply Operations on Array to Maximize Sum of Squares",
+      "slug": "apply-operations-on-array-to-maximize-sum-of-squares",
+      "problemName": "2897-apply-operations-on-array-to-maximize-sum-of-squares",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/",
+      "folderPath": "leet/2897-apply-operations-on-array-to-maximize-sum-of-squares/",
+      "readmePath": "leet/2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2897-apply-operations-on-array-to-maximize-sum-of-squares.py",
+          "path": "leet/2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.py",
+          "sha": "09a1f9e3f2ba94103bef05286bc849f565b131c9",
+          "lastSyncedAt": "2026-12-23T10:00:25.783Z"
         }
       ]
     },
