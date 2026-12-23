@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 0 | 4 | 0 |
+| 5 | 1 | 4 | 0 |
 
 ## Activity
 
@@ -17,18 +17,18 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 2 |
-| 2026-12-23 | 1 |
+| 2026-12-23 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 50% |
-| Greedy | 2 | 50% |
-| Two Pointers | 2 | 50% |
-| Binary Search | 1 | 25% |
-| Math | 1 | 25% |
-| String | 1 | 25% |
+| Array | 2 | 40% |
+| Greedy | 2 | 40% |
+| Math | 2 | 40% |
+| Two Pointers | 2 | 40% |
+| Binary Search | 1 | 20% |
+| String | 1 | 20% |
 
 ## Topics
 
@@ -37,7 +37,7 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 2 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Math](Topics/math/) | 1 |
+| [Math](Topics/math/) | 2 |
 | [String](Topics/string/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->
