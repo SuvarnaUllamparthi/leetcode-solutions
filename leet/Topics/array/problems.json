@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T09:59:41.722Z",
+  "updatedAt": "2026-12-23T09:59:54.118Z",
   "problems": [
     {
       "frontendId": "134",
@@ -144,6 +144,26 @@
           "path": "leet/2301-match-substring-after-replacement/2301-match-substring-after-replacement.py",
           "sha": "106d4406b298046bc8093db4e338ce72a5720340",
           "lastSyncedAt": "2026-12-23T09:58:53.420Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "problemName": "3882-minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-xor-path-in-a-grid/",
+      "folderPath": "leet/3882-minimum-xor-path-in-a-grid/",
+      "readmePath": "leet/3882-minimum-xor-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3882-minimum-xor-path-in-a-grid.py",
+          "path": "leet/3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.py",
+          "sha": "617f68d6fea6dac5ec1294b95c37b37c116ba0a4",
+          "lastSyncedAt": "2026-12-23T09:59:54.118Z"
         }
       ]
     }
