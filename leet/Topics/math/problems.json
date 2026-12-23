@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-23T09:35:56.913Z",
+  "updatedAt": "2026-12-23T09:45:30.190Z",
   "problems": [
     {
       "frontendId": "738",
@@ -24,6 +24,26 @@
           "path": "leet/0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
           "sha": "482444288308ad4105082fb3f05daafedd74ddf7",
           "lastSyncedAt": "2026-12-11T09:35:38.801Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1281",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "problemName": "1281-subtract-the-product-and-sum-of-digits-of-an-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "folderPath": "leet/1281-subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "readmePath": "leet/1281-subtract-the-product-and-sum-of-digits-of-an-integer/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1281-subtract-the-product-and-sum-of-digits-of-an-integer.py",
+          "path": "leet/1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.py",
+          "sha": "747bad9ab7d11ceb6261ae58ea5fe4557ea4b557",
+          "lastSyncedAt": "2026-12-23T09:45:30.190Z"
         }
       ]
     },
