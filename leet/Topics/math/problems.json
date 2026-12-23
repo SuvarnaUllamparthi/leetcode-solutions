@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T09:35:38.801Z",
+  "updatedAt": "2026-12-23T09:19:29.225Z",
   "problems": [
     {
       "frontendId": "738",
@@ -24,6 +24,26 @@
           "path": "leet/0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
           "sha": "482444288308ad4105082fb3f05daafedd74ddf7",
           "lastSyncedAt": "2026-12-11T09:35:38.801Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "problemName": "2235-add-two-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-integers/",
+      "folderPath": "leet/2235-add-two-integers/",
+      "readmePath": "leet/2235-add-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2235-add-two-integers.py",
+          "path": "leet/2235-add-two-integers/2235-add-two-integers.py",
+          "sha": "89fdcaebeb9196a8cd1b909e874a3f80a7a9be4e",
+          "lastSyncedAt": "2026-12-23T09:19:29.225Z"
         }
       ]
     }
