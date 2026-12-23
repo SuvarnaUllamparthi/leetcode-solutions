@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T05:26:34.278Z",
+  "updatedAt": "2026-12-23T09:57:56.771Z",
   "problems": [
     {
       "frontendId": "3983",
@@ -23,7 +23,7 @@
           "filename": "3983-subsequence-after-one-replacement.py",
           "path": "leet/3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.py",
           "sha": "40a8502cb7c839bc4e198a3277031e0bc9c556f8",
-          "lastSyncedAt": "2026-12-11T05:26:34.278Z"
+          "lastSyncedAt": "2026-12-23T09:57:56.771Z"
         }
       ]
     }
