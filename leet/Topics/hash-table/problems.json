@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-23T09:59:08.804Z",
+  "updatedAt": "2026-12-23T09:59:16.787Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "leet/0169-majority-element/",
+      "readmePath": "leet/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0169-majority-element.py",
+          "path": "leet/0169-majority-element/0169-majority-element.py",
+          "sha": "c6c1857c975a7addba4170e152d83daf6424b2d4",
+          "lastSyncedAt": "2026-12-23T09:59:16.787Z"
+        }
+      ]
+    },
     {
       "frontendId": "448",
       "title": "Find All Numbers Disappeared in an Array",
