@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-23T09:45:30.190Z",
+  "updatedAt": "2026-12-23T09:57:14.200Z",
   "problems": [
+    {
+      "frontendId": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "problemName": "0009-palindrome-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+      "folderPath": "leet/0009-palindrome-number/",
+      "readmePath": "leet/0009-palindrome-number/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0009-palindrome-number.py",
+          "path": "leet/0009-palindrome-number/0009-palindrome-number.py",
+          "sha": "37dbe11048e3ed545ab265b219a059665e0944c8",
+          "lastSyncedAt": "2026-12-23T09:57:14.200Z"
+        }
+      ]
+    },
     {
       "frontendId": "738",
       "title": "Monotone Increasing Digits",
