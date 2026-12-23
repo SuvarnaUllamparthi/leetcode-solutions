@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T09:59:08.804Z",
+  "updatedAt": "2026-12-23T09:59:16.787Z",
   "problems": [
     {
       "frontendId": "134",
@@ -44,6 +44,26 @@
           "path": "leet/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.py",
           "sha": "4c44ed178bb0894c3b6d582a09d4b86d1ced783a",
           "lastSyncedAt": "2026-12-23T09:57:46.487Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "leet/0169-majority-element/",
+      "readmePath": "leet/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0169-majority-element.py",
+          "path": "leet/0169-majority-element/0169-majority-element.py",
+          "sha": "c6c1857c975a7addba4170e152d83daf6424b2d4",
+          "lastSyncedAt": "2026-12-23T09:59:16.787Z"
         }
       ]
     },
