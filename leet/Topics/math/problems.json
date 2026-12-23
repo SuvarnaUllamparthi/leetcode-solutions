@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-23T09:58:20.693Z",
+  "updatedAt": "2026-12-23T09:58:44.313Z",
   "problems": [
     {
       "frontendId": "9",
@@ -24,6 +24,26 @@
           "path": "leet/0009-palindrome-number/0009-palindrome-number.py",
           "sha": "37dbe11048e3ed545ab265b219a059665e0944c8",
           "lastSyncedAt": "2026-12-23T09:57:35.564Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "leet/0171-excel-sheet-column-number/",
+      "readmePath": "leet/0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0171-excel-sheet-column-number.py",
+          "path": "leet/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
+          "sha": "2fc7c07766b42fa8c1932ebe308effbbbe801fe2",
+          "lastSyncedAt": "2026-12-23T09:58:44.313Z"
         }
       ]
     },
