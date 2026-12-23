@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T09:58:30.242Z",
+  "updatedAt": "2026-12-23T09:58:53.420Z",
   "problems": [
     {
       "frontendId": "134",
@@ -64,6 +64,26 @@
           "path": "leet/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.py",
           "sha": "3fc9f8e6f331811c3cdb3845b41b24d0ebb87032",
           "lastSyncedAt": "2026-12-23T09:58:30.242Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "leet/2301-match-substring-after-replacement/",
+      "readmePath": "leet/2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2301-match-substring-after-replacement.py",
+          "path": "leet/2301-match-substring-after-replacement/2301-match-substring-after-replacement.py",
+          "sha": "106d4406b298046bc8093db4e338ce72a5720340",
+          "lastSyncedAt": "2026-12-23T09:58:53.420Z"
         }
       ]
     }
