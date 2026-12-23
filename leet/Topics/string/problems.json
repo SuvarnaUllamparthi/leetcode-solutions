@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T09:57:56.771Z",
+  "updatedAt": "2026-12-23T09:58:44.313Z",
   "problems": [
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "leet/0171-excel-sheet-column-number/",
+      "readmePath": "leet/0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0171-excel-sheet-column-number.py",
+          "path": "leet/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
+          "sha": "2fc7c07766b42fa8c1932ebe308effbbbe801fe2",
+          "lastSyncedAt": "2026-12-23T09:58:44.313Z"
+        }
+      ]
+    },
     {
       "frontendId": "3983",
       "title": "Subsequence After One Replacement",
