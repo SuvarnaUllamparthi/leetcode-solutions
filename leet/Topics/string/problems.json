@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T10:01:26.733Z",
+  "updatedAt": "2026-12-23T10:01:42.334Z",
   "problems": [
     {
       "frontendId": "171",
@@ -44,6 +44,26 @@
           "path": "leet/0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.py",
           "sha": "56cb8e937ba16945e9398de656245eb8fce20382",
           "lastSyncedAt": "2026-12-23T10:01:26.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "921",
+      "title": "Minimum Add to Make Parentheses Valid",
+      "slug": "minimum-add-to-make-parentheses-valid",
+      "problemName": "0921-minimum-add-to-make-parentheses-valid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+      "folderPath": "leet/0921-minimum-add-to-make-parentheses-valid/",
+      "readmePath": "leet/0921-minimum-add-to-make-parentheses-valid/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0921-minimum-add-to-make-parentheses-valid.py",
+          "path": "leet/0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.py",
+          "sha": "bd2319af95723eb9e68b341d932ad6e55b4db423",
+          "lastSyncedAt": "2026-12-23T10:01:42.334Z"
         }
       ]
     },
