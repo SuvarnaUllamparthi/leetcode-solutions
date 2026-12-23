@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-23T10:00:54.933Z",
+  "updatedAt": "2026-12-23T10:01:15.451Z",
   "problems": [
+    {
+      "frontendId": "1021",
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "problemName": "1021-remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-outermost-parentheses/",
+      "folderPath": "leet/1021-remove-outermost-parentheses/",
+      "readmePath": "leet/1021-remove-outermost-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1021-remove-outermost-parentheses.py",
+          "path": "leet/1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.py",
+          "sha": "51f255c278724839fe2a14a3a5ff4e50f76ebbd5",
+          "lastSyncedAt": "2026-12-23T10:01:15.451Z"
+        }
+      ]
+    },
     {
       "frontendId": "1541",
       "title": "Minimum Insertions to Balance a Parentheses String",
