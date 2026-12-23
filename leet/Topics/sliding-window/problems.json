@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sliding-window",
+    "name": "Sliding Window",
+    "tagId": "55821"
+  },
+  "updatedAt": "2026-12-23T09:59:41.722Z",
+  "problems": [
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "leet/0219-contains-duplicate-ii/",
+      "readmePath": "leet/0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0219-contains-duplicate-ii.py",
+          "path": "leet/0219-contains-duplicate-ii/0219-contains-duplicate-ii.py",
+          "sha": "133361406467e4de06e78cd2338992c1b80de542",
+          "lastSyncedAt": "2026-12-23T09:59:41.722Z"
+        }
+      ]
+    }
+  ]
+}
