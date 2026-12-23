@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-23T10:00:09.642Z",
+  "updatedAt": "2026-12-23T10:00:37.413Z",
   "problems": [
     {
       "frontendId": "169",
@@ -44,6 +44,26 @@
           "path": "leet/0217-contains-duplicate/0217-contains-duplicate.py",
           "sha": "52a7dcc5115f1ad90805e28e9768b715d0b026de",
           "lastSyncedAt": "2026-12-23T10:00:09.642Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2333",
+      "title": "Minimum Sum of Squared Difference",
+      "slug": "minimum-sum-of-squared-difference",
+      "problemName": "2333-minimum-sum-of-squared-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-squared-difference/",
+      "folderPath": "leet/2333-minimum-sum-of-squared-difference/",
+      "readmePath": "leet/2333-minimum-sum-of-squared-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2333-minimum-sum-of-squared-difference.py",
+          "path": "leet/2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.py",
+          "sha": "b27e35412d905d39d48053cdd79b4e23784367d3",
+          "lastSyncedAt": "2026-12-23T10:00:37.413Z"
         }
       ]
     }
