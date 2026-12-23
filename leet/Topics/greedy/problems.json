@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-23T10:00:37.413Z",
+  "updatedAt": "2026-12-23T10:00:54.933Z",
   "problems": [
     {
       "frontendId": "134",
@@ -44,6 +44,26 @@
           "path": "leet/0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
           "sha": "482444288308ad4105082fb3f05daafedd74ddf7",
           "lastSyncedAt": "2026-12-23T09:57:51.911Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1541",
+      "title": "Minimum Insertions to Balance a Parentheses String",
+      "slug": "minimum-insertions-to-balance-a-parentheses-string",
+      "problemName": "1541-minimum-insertions-to-balance-a-parentheses-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/",
+      "folderPath": "leet/1541-minimum-insertions-to-balance-a-parentheses-string/",
+      "readmePath": "leet/1541-minimum-insertions-to-balance-a-parentheses-string/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1541-minimum-insertions-to-balance-a-parentheses-string.py",
+          "path": "leet/1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.py",
+          "sha": "825dbadb93e01bc9530f227a8e75025642454e8a",
+          "lastSyncedAt": "2026-12-23T10:00:54.933Z"
         }
       ]
     },
