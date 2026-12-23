@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-23T09:58:53.420Z",
+  "updatedAt": "2026-12-23T09:59:08.804Z",
   "problems": [
+    {
+      "frontendId": "448",
+      "title": "Find All Numbers Disappeared in an Array",
+      "slug": "find-all-numbers-disappeared-in-an-array",
+      "problemName": "0448-find-all-numbers-disappeared-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/",
+      "folderPath": "leet/0448-find-all-numbers-disappeared-in-an-array/",
+      "readmePath": "leet/0448-find-all-numbers-disappeared-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0448-find-all-numbers-disappeared-in-an-array.py",
+          "path": "leet/0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.py",
+          "sha": "c1f00b2598c680eeb77c6d0c86a4970d4912a948",
+          "lastSyncedAt": "2026-12-23T09:59:08.804Z"
+        }
+      ]
+    },
     {
       "frontendId": "2295",
       "title": "Replace Elements in an Array",
