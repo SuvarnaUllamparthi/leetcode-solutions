@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-23T10:06:50.470Z",
+  "updatedAt": "2026-12-29T10:17:06.594Z",
   "problems": [
     {
       "frontendId": "9",
@@ -44,6 +44,26 @@
           "path": "leet/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
           "sha": "2fc7c07766b42fa8c1932ebe308effbbbe801fe2",
           "lastSyncedAt": "2026-12-23T09:58:44.313Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "leet/0231-power-of-two/",
+      "readmePath": "leet/0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0231-power-of-two.py",
+          "path": "leet/0231-power-of-two/0231-power-of-two.py",
+          "sha": "df9e65ca1b3442de51eb4ed85b13cbca10728b75",
+          "lastSyncedAt": "2026-12-29T10:17:06.594Z"
         }
       ]
     },
