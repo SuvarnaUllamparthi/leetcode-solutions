@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T10:00:37.413Z",
+  "updatedAt": "2026-12-29T09:40:03.135Z",
   "problems": [
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "leet/0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "leet/0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0026-remove-duplicates-from-sorted-array.py",
+          "path": "leet/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
+          "sha": "3d1bc9f432333ea5faac42842b606560042725ff",
+          "lastSyncedAt": "2026-12-29T09:40:03.135Z"
+        }
+      ]
+    },
     {
       "frontendId": "134",
       "title": "Gas Station",
